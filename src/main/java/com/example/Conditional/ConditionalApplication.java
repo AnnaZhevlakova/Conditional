@@ -8,8 +8,8 @@ import org.springframework.web.bind.annotation.RestController;
 @SpringBootApplication
 public class ConditionalApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(ConditionalApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(ConditionalApplication.class, args);
+    }
 
 }
